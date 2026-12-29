@@ -16,8 +16,8 @@
 
 <p align="center">
   <a href="https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-0.5.10-Mac.zip"><strong>下载 Mac 正式版 0.5.10</strong></a> &middot;
-  <a href="https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.10-windows-preview"><strong>Windows x64 0.5.10 预览版</strong></a> &middot;
-  <a href="https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.10-linux-preview"><strong>Linux 0.5.10 预览版</strong></a><br />
+  <a href="https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-0.5.10-Linux.zip"><strong>下载 Linux 正式版 0.5.10</strong></a> &middot;
+  <a href="https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.10-windows-preview"><strong>Windows x64 0.5.10 预览版</strong></a><br />
   <sub>在「任务」查看待取回作品。提交后即使 Flow 短暂报错，插件也会继续查收，避免重复生成。</sub><br />
   <a href="https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-Mac.html">Mac 离线演示页</a> &middot;
   <a href="CREATIVE_TOOLS.zh-CN.md">创作工具与画廊</a> &middot;
@@ -50,7 +50,7 @@
 | 🧾 **先查价再确认，可恢复排队任务** | 点 **查看所需积分** 核对模型、比例和点数，再决定是否提交。提交后 30 分钟内可恢复检查，7 天内可尝试找回作品。找回时不会重新提交生成。 |
 | 👤 **多 Gmail 换号与草稿隔离** | 支持在面板里切换多个 Gmail 账号（本机仅以打码邮箱和摘要记住最近最多 10 个账号），换号自动隔离提示词草稿，避免串号误发。 |
 | 🧊 **4 层 RGBA 3D 拆层与可编辑 SVG** | 摆放图层、查看 3D 爆炸拆层、双击直改分层 SVG 矢量文字、裁剪时间线均可在本机完成。配置 Gemini API Key 或 Vertex AI 后还支持自动拆层和 8K 透明图层放大。 |
-| 🎵 **Lyria 4 / Flow Music 配乐与剪成片** | Mac 正式版、Windows 和 Linux 预览版均可试用免 Key 配乐。Mac 上已用 Chrome 实测 MP3 自动入轨，Windows 11 已验证从原对话取回已有歌曲。也可用单独计费的 Gemini API 生成 Lyria 4 配乐、修改指定片段。 |
+| 🎵 **Lyria 4 / Flow Music 配乐与剪成片** | Mac 和 Linux 正式版、Windows 预览版均可试用免 Key 配乐。Mac 与 Arch Linux（Wayland/KDE，Chrome CDP）均已实测新歌自动入轨，Windows 11 已验证从原对话取回已有歌曲。也可用单独计费的 Gemini API 生成 Lyria 4 配乐、修改指定片段。 |
 | 🧩 **开放工作流广场与 SHA-256 审计** | 内置 12 个创作模块与 8 套精选工作流（含破框裸眼 3D、原生透明贴纸等），导入外部脚本工作流时可审查源码，插件用 SHA-256 校验目录内容是否发生变化。 |
 
 ## 实机画廊
@@ -112,7 +112,7 @@
 | --- | --- | --- |
 | Mac | [下载 0.5.10 正式版 ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-0.5.10-Mac.zip) · [安装与卸载](FLOW_QUICKSTART.md) | 连接 Chrome 需要为 Antigravity 开启辅助功能权限。可使用 App 自带的 Node.js。支持英文和简体中文界面，新增繁体中文常用控件识别。 |
 | Windows x64 | [下载 0.5.10 预览版 ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10-windows-preview/Craft-Flow-0.5.10-Windows-x64-preview.zip) · [安装](WINDOWS_QUICKSTART.md) · [测试清单](WINDOWS_VERIFY.md) | 两个组件均未签名。Windows 11 已用 0.5.1 插件服务在已登录的 Chats 项目提交一张报价 0 积分的图片，约 52 秒后自动导入图层，重启服务后仍可读取。首次登录、付费生成及新视频和新音乐的自动回传仍待实测。系统拦截时请停止，保留安全设置。 |
-| Linux | [下载 0.5.10 预览版 ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10-linux-preview/Craft-Flow-0.5.10-Linux.zip) · [安装](LINUX_QUICKSTART.md) | Linux 预览版面向 Ubuntu 和 Arch Linux。需 Node.js 22 及以上版本，使用 Chrome、Chromium 或 Edge。后续需手动更新。首次登录、生成和自动回传仍待真机验收。 |
+| Linux | [下载 0.5.10 正式版 ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-0.5.10-Linux.zip) · [安装](LINUX_QUICKSTART.md) | 面向 Ubuntu 和 Arch Linux 的正式版。需 Node.js 22 及以上版本，通过原生本机 CDP 连接 Chrome、Chromium 或 Edge。Flow 网页版与 Flow Music 的登录、生成和自动回传已在 Arch Linux（Wayland/KDE，Chrome CDP）真机验证，并在 Ubuntu 完成 CI 验证。 |
 
 **上手图解**　[登录、下载目录、排队恢复和配乐取回](./PREVIEW_WALKTHROUGH.md)。图中使用 Windows 预览版和示例数据。
 
@@ -166,7 +166,7 @@
 
 ## 权限与隐私
 
-- Craft Flow 通过浏览器中可见的 Flow 网页控件工作。Mac 辅助功能可让 Antigravity 控制其他应用。Windows 预览版使用系统界面自动化。Linux 预览版通过本机 Chrome 开发者工具协议（CDP）连接浏览器。也可在官网下载原件后拖入插件。
+- Craft Flow 通过浏览器中可见的 Flow 网页控件工作。Mac 辅助功能可让 Antigravity 控制其他应用。Windows 预览版使用系统界面自动化。Linux 正式版通过本机 Chrome 开发者工具协议（CDP）连接浏览器。也可在官网下载原件后拖入插件。
 - 登录和验证由你在 Google 页面完成。插件核对网页显示的邮箱和积分，不读取密码或 Cookie。提交时提示词发送至 Google Flow。通过文件夹取回时，插件最多用 60 秒匹配所选下载目录中的新文件名。Ego-lite 在 Craft Flow 工作区直接接收下载。
 - 本机为最近最多 10 个账号记住打码邮箱、比对摘要和上次项目路径。可在面板中忘记项目。设置中保存的可选 API Key 会写入本机配置文件。请勿分享配置文件，仅运行你信任的外部脚本。
 

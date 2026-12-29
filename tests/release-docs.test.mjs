@@ -52,8 +52,8 @@ test("Mac stable and Windows preview have separate download and update paths",()
 });
 
 
-test("Linux preview uses a dedicated download and manual update guide",()=>{
-  const tag="v"+version+"-linux-preview";
+test("Linux stable uses the main release tag and asset without preview labels",()=>{
+  const tag="v"+version;
   const base="https://github.com/ZSeven-W/craft-flow/releases/";
   const zip=base+"download/"+tag+"/Craft-Flow-"+version+"-Linux.zip";
   for (const file of ["README.md","docs/README.zh-CN.md","docs/LINUX_QUICKSTART.md"]) {
@@ -61,7 +61,9 @@ test("Linux preview uses a dedicated download and manual update guide",()=>{
   }
   for (const file of ["docs/INSTALL_AGENT.md","docs/LINUX_QUICKSTART.md"]) {
     assert.ok(read(file).includes(base+"tag/"+tag+")"),file);
-    assert.match(read(file),/updates are manual/i);
+  }
+  for (const file of ["README.md","docs/README.zh-CN.md","docs/INSTALL_AGENT.md","docs/LINUX_QUICKSTART.md","install.sh"]) {
+    assert.doesNotMatch(read(file),/-linux-preview|Linux (?:preview|预览版)|updates are manual/i,file);
   }
 });
 

@@ -1,10 +1,10 @@
 # Craft Flow · GNU/Linux (Ubuntu & Arch Linux) 0.5.10
 
-**[下载 Linux 预览包 · Download Linux ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10-linux-preview/Craft-Flow-0.5.10-Linux.zip)** · [SHA256.txt](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10-linux-preview/SHA256.txt) · [发布说明 · Release notes](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.10-linux-preview)
+**[下载 Linux 正式版 · Download Linux ZIP](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/Craft-Flow-0.5.10-Linux.zip)** · [SHA256.txt](https://github.com/ZSeven-W/craft-flow/releases/download/v0.5.10/SHA256.txt) · [发布说明 · Release notes](https://github.com/ZSeven-W/craft-flow/releases/tag/v0.5.10)
 
-Linux preview for Ubuntu and Arch Linux on Wayland or X11. First sign-in, generation and automatic import still need live testing. Updates are manual.
+Stable GNU/Linux release for Ubuntu and Arch Linux on Wayland or X11. Flow Web and Flow Music sign-in, generation and hands-free auto-import are live-verified on Arch Linux (Wayland/KDE, Chrome CDP) and CI-verified on Ubuntu.
 
-Linux 预览版面向 Ubuntu 和 Arch Linux 的 Wayland 或 X11 桌面。首次登录、生成及自动回传仍待真机验收。后续需手动更新。
+Ubuntu 和 Arch Linux（Wayland 或 X11 桌面）正式版。Flow 网页版与 Flow Music 的登录、生成及自动回传已在 Arch Linux（Wayland/KDE，Chrome CDP）真机验证，并在 Ubuntu 完成 CI 验证。
 
 **Upgrading from 0.5.9?** Save your project and finish active downloads. Move the old `craft-flow` folder outside the plugins directory before installing the new ZIP. Keep your project data. Restart only Craft Flow’s **studio** service.
 
@@ -41,9 +41,9 @@ sudo apt install zenity ffmpeg python3-pil xdg-user-dirs
 2. Extract the ZIP. Copy the entire `craft-flow` folder to `~/.gemini/config/plugins/`. Check that `~/.gemini/config/plugins/craft-flow/plugin.json` exists.
 
    解压后把整个 `craft-flow` 文件夹放入 `~/.gemini/config/plugins/`。确认 `plugin.json` 在 `craft-flow` 下，避免多套一层同名目录。
-3. Open **Antigravity App → Plugins → Craft Flow (Linux Preview)**. Check that the panel shows version 0.5.10.
+3. Open **Antigravity App → Plugins → Craft Flow (Linux)**. Check that the panel shows version 0.5.10.
 
-   打开 **Antigravity App → Plugins → Craft Flow (Linux Preview)**。在面板中核对版本号为 0.5.10。
+   打开 **Antigravity App → Plugins → Craft Flow (Linux)**。在面板中核对版本号为 0.5.10。
 
 ## First connection · 首次连接
 
