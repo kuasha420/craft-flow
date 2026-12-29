@@ -136,8 +136,7 @@ downloaded file manually without submitting another generation.
 
 Call `open_studio({ mode: "audio", projectId })` for the intended project.
 
-- **Flow Music** uses separate music credits without an API key. The Mac
-  integration is experimental. For an existing song, select the original chat
+- **Flow Music** uses separate music credits without an API key. For an existing song, select the original chat
   and choose **Find existing track**. Confirm the account, title and duration
   of the single match before importing. No new request is needed. Never call the app-only `studio_flow_music` from chat.
   Chrome is the default. When Ego-lite is selected, use the Craft Flow
